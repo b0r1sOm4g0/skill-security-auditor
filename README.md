@@ -21,7 +21,7 @@
 <p align="center">
   ⭐ <strong>Curtiu a skill?</strong> <a href="https://github.com/b0r1sOm4g0/skill-security-auditor">Deixa uma estrela aqui no repositório</a> — ajuda muito o projeto a chegar em mais devs!<br>
   🏆 <strong>Curtiu? <a href="https://mamaevireidev.com.br/?p=skill-security-auditor">Vota no ranking do mamãe virei dev</a></strong> — é só abrir a ficha e curtir, sem cadastro.<br>
-  🌐 <a href="https://skill-security-auditor.jonashm.com/">Página do projeto</a> · 🤝 <a href="#-como-contribuir">Contribuir</a> · ☕ <a href="#-apoie-o-projeto">Apoiar no Pix</a> · 🇺🇸 <a href="#-english-summary">English</a>
+  🌐 <a href="https://skill-security-auditor.jonashm.com/">Página do projeto</a> · 🤝 <a href="#-como-contribuir">Contribuir</a> · ☕ <a href="#-apoie-o-projeto">Apoiar (Pix ou USDT)</a> · 🇺🇸 <a href="#-english-summary">English</a>
 </p>
 
 ---
@@ -124,6 +124,12 @@ O **Skill Security Auditor** é 100% gratuito e código aberto (MIT). Se ele te 
 ```text
 00020126370014br.gov.bcb.pix0115pix@jonashm.com5204000053039865802BR5910Jonas Melo6009SAO PAULO62070503***630494F8
 ```
+
+**USDT (rede Solana):**
+```text
+8oxbottkuQHwvgp4Jp2KchnwMVVwFXcHLZhL4hzzFgUe
+```
+Usa só a rede Solana: por outra rede, o valor pode se perder.
 
 - 🌐 Mais projetos e consultoria: [jonashm.com](https://jonashm.com)
 - 🧰 Packs e ferramentas prontas: [wisetools.gumroad.com](https://wisetools.gumroad.com)
