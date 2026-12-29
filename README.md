@@ -143,6 +143,6 @@ Usa só a rede Solana: por outra rede, o valor pode se perder.
 
 **Open-source, MIT-licensed agent skill** for **Claude Code, Codex, Antigravity, Cursor**, and any `SKILL.md`-compatible agent. It audits both **executable code/dependencies** and **natural-language instructions (`SKILL.md`, prompts, MCP schemas)** *before* installation, returning a clear verdict (`SAFE TO INSTALL`, `INSTALL WITH CAUTION`, or `DO NOT INSTALL`), an evidence-backed findings table, and an isolated setup plan.
 
-- 🌐 Landing page (EN / PT-BR): [skill-security-auditor.jonashm.com/en/](https://skill-security-auditor.jonashm.com/en/)
+- 🌐 Landing page: [PT](https://skill-security-auditor.jonashm.com/pt/) · [EN](https://skill-security-auditor.jonashm.com/en/) · [ES](https://skill-security-auditor.jonashm.com/es/)
 - 🤝 Contributions & new audit rules welcome — see [`CONTRIBUTING.md`](CONTRIBUTING.md) or [open an issue](https://github.com/b0r1sOm4g0/skill-security-auditor/issues).
 - ⭐ If it saved you from a bad install, please **star the repo**!
