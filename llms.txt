@@ -1,0 +1,25 @@
+# Skill Security Auditor
+
+> Free, open-source (MIT) SKILL.md that makes an AI agent audit another skill, MCP server, CLI, package or API integration before installation, checking both the code and the natural-language instructions. Made by Jonas Melo.
+
+- Core rule: clean source code does not mean safe instructions.
+- Works with Claude Code, Codex, Antigravity, Cursor and other agents that read SKILL.md files. No server and no API key of its own.
+- Read-only inspection: it never runs installers, npx or MCP servers during the audit.
+- Output: a verdict (SAFE TO INSTALL WITH STANDARD ISOLATION, INSTALL WITH CAUTION, or DO NOT INSTALL), a findings table with quoted evidence, an isolated setup plan and a list of manual checks.
+- A SAFE verdict is not a guarantee: closed backends are reported as unverified.
+
+## Pages
+
+- [English](https://skill-security-auditor.jonashm.com/en/)
+- [Português](https://skill-security-auditor.jonashm.com/pt/)
+- [Español](https://skill-security-auditor.jonashm.com/es/)
+
+## Source
+
+- [GitHub repository](https://github.com/b0r1sOm4g0/skill-security-auditor)
+- [README](https://raw.githubusercontent.com/b0r1sOm4g0/skill-security-auditor/main/README.md)
+- [SKILL.md](https://raw.githubusercontent.com/b0r1sOm4g0/skill-security-auditor/main/SKILL.md): the skill itself
+
+## Author
+
+- [Jonas Melo](https://jonashm.com/en)

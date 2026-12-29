@@ -29,6 +29,98 @@
   <meta property="og:image:alt" content="Skill Security Auditor: audita código e instruções de skills, MCPs e APIs antes de instalar.">
   <meta name="twitter:card" content="summary_large_image">
 
+  <meta name="robots" content="max-image-preview:large">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "WebPage",
+    "FAQPage"
+   ],
+   "@id": "https://skill-security-auditor.jonashm.com/pt/#webpage",
+   "url": "https://skill-security-auditor.jonashm.com/pt/",
+   "name": "Skill Security Auditor: audita skills, MCPs e APIs antes de instalar",
+   "description": "Skill open-source (MIT) para Claude Code, Codex, Antigravity e Cursor auditarem código e instruções (SKILL.md) de qualquer skill, MCP, CLI ou API antes de instalar.",
+   "inLanguage": "pt-BR",
+   "dateModified": "2026-12-29",
+   "about": {
+    "@id": "https://skill-security-auditor.jonashm.com/#software"
+   },
+   "author": {
+    "@id": "https://jonashm.com/#person"
+   },
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "É seguro instalar uma skill ou um MCP da internet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nem sempre. O código pode estar limpo e mesmo assim a instrução mandar o agente instalar globalmente, ler tua memória ou se atualizar sozinho. Vale revisar código, instruções e permissões antes, travar a versão e instalar numa pasta isolada."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O que dá pra auditar com ela?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Skills (SKILL.md), servidores MCP, CLIs, pacotes npm ou Python e integrações com API. Tu passa o link ou a pasta e pede a revisão antes de instalar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ela executa o que está analisando?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. A inspeção é só de leitura: ela não roda npm install, npx, pip install nem servidores MCP, e só segue pra instalação depois que tu aprovar o plano."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Um veredito \"SAFE\" garante que não tem risco?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. Significa que nenhum sinal crítico apareceu no que deu pra ler. Backends fechados ficam listados como não verificados, e preço, retenção de dados e termos continuam sendo checagem tua."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Com quais agentes funciona e quanto custa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Claude Code, Codex, Antigravity, Cursor e outros agentes que leem SKILL.md. É grátis, com licença MIT, sem servidor nem chave de API própria."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "@id": "https://skill-security-auditor.jonashm.com/#software",
+   "name": "Skill Security Auditor",
+   "description": "Skill open-source (MIT) para Claude Code, Codex, Antigravity e Cursor auditarem código e instruções (SKILL.md) de qualquer skill, MCP, CLI ou API antes de instalar.",
+   "url": "https://skill-security-auditor.jonashm.com/pt/",
+   "codeRepository": "https://github.com/b0r1sOm4g0/skill-security-auditor",
+   "license": "https://github.com/b0r1sOm4g0/skill-security-auditor/blob/main/LICENSE",
+   "image": "https://skill-security-auditor.jonashm.com/social-preview.png",
+   "isAccessibleForFree": true,
+   "author": {
+    "@id": "https://jonashm.com/#person"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://jonashm.com/#person",
+   "name": "Jonas Melo",
+   "url": "https://jonashm.com",
+   "sameAs": [
+    "https://github.com/b0r1sOm4g0"
+   ]
+  }
+ ]
+}
+  </script>
+
   <link rel="stylesheet" href="../style.css">
   <style>
     :root { --accent: #10b981; --bar: linear-gradient(#10b981, #06b6d4); }
@@ -62,7 +154,7 @@
         <a class="btn" href="#contribute">Contribuir</a>
       </div>
       <p class="lead">
-        A regra é direta: <strong>código limpo não garante instrução segura</strong>. Muitas vezes o pacote não toca no teu <code>.env</code>
+        A Skill Security Auditor é uma skill grátis que faz o teu agente de IA revisar outra skill, servidor MCP, CLI ou API antes de instalar. A regra é direta: <strong>código limpo não garante instrução segura</strong>. Muitas vezes o pacote não toca no teu <code>.env</code>
         nem no <code>.ssh</code>, mas o <code>SKILL.md</code> manda o agente instalar globalmente, puxar dados da tua memória,
         fazer auto-update silencioso ou subir arquivos em links públicos que nunca expiram.
       </p>
@@ -124,6 +216,16 @@ Quero ver os riscos pro meu ambiente e como instalar de forma isolada.</code></p
       </ul>
     </section>
 
+    <section id="faq">
+      <p class="kicker">Dúvidas</p>
+      <h2>Perguntas frequentes</h2>
+      <details class="faq" open><summary><h3>É seguro instalar uma skill ou um MCP da internet?</h3></summary><p>Nem sempre. O código pode estar limpo e mesmo assim a instrução mandar o agente instalar globalmente, ler tua memória ou se atualizar sozinho. Vale revisar código, instruções e permissões antes, travar a versão e instalar numa pasta isolada.</p></details>
+      <details class="faq"><summary><h3>O que dá pra auditar com ela?</h3></summary><p>Skills (<code>SKILL.md</code>), servidores MCP, CLIs, pacotes npm ou Python e integrações com API. Tu passa o link ou a pasta e pede a revisão antes de instalar.</p></details>
+      <details class="faq"><summary><h3>Ela executa o que está analisando?</h3></summary><p>Não. A inspeção é só de leitura: ela não roda <code>npm install</code>, <code>npx</code>, <code>pip install</code> nem servidores MCP, e só segue pra instalação depois que tu aprovar o plano.</p></details>
+      <details class="faq"><summary><h3>Um veredito "SAFE" garante que não tem risco?</h3></summary><p>Não. Significa que nenhum sinal crítico apareceu no que deu pra ler. Backends fechados ficam listados como não verificados, e preço, retenção de dados e termos continuam sendo checagem tua.</p></details>
+      <details class="faq"><summary><h3>Com quais agentes funciona e quanto custa?</h3></summary><p>Claude Code, Codex, Antigravity, Cursor e outros agentes que leem <code>SKILL.md</code>. É grátis, com licença MIT, sem servidor nem chave de API própria.</p></details>
+    </section>
+
     <section id="contribute">
       <div class="offer">
         <div>
@@ -161,8 +263,9 @@ Quero ver os riscos pro meu ambiente e como instalar de forma isolada.</code></p
 
   <footer>
     <p>Distribuído sob a <a href="https://github.com/b0r1sOm4g0/skill-security-auditor/blob/main/LICENSE">Licença MIT</a>
-       · Feito por <a href="https://jonashm.com">Jonas Melo</a> (<a href="https://github.com/b0r1sOm4g0">b0r1sOm4g0</a>)
+       · Feito por <a href="https://jonashm.com/pt">Jonas Melo</a> (<a href="https://github.com/b0r1sOm4g0">b0r1sOm4g0</a>)
        · <a href="https://wisetools.gumroad.com/">Wise Tools</a></p>
+    <p>Outros projetos: <a href="https://adsparo-mcp.jonashm.com/pt/">Adsparo MCP</a> · <a href="https://focus-todo-mcp.jonashm.com/pt/">Focus To-Do MCP</a> · <a href="https://earth.jonashm.com/pt/">Earth Live Simulator</a> · <a href="https://skill-carousel-video.jonashm.com/pt/">Skill Carousel Video</a></p>
   </footer>
 
   <script>
