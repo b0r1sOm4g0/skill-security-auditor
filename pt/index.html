@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skill Security Auditor: audita skills, MCPs e APIs antes de instalar</title>
+  <meta name="description" content="Skill open-source (MIT) para Claude Code, Codex, Antigravity e Cursor auditarem código e instruções (SKILL.md) de qualquer skill, MCP, CLI ou API antes de instalar.">
+  <link rel="canonical" href="https://skill-security-auditor.jonashm.com/pt/">
+  <link rel="alternate" hreflang="pt-BR" href="https://skill-security-auditor.jonashm.com/pt/">
+  <link rel="alternate" hreflang="en" href="https://skill-security-auditor.jonashm.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://skill-security-auditor.jonashm.com/">
+  <link rel="icon" type="image/png" sizes="128x128" href="../icon-128.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <meta name="theme-color" content="#0d1117">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Skill Security Auditor">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Skill Security Auditor: audita skills, MCPs e APIs antes de instalar">
+  <meta property="og:description" content="Skill open-source (MIT) para agentes de IA auditarem código e instruções (SKILL.md) antes da instalação, com veredito e plano isolado.">
+  <meta property="og:url" content="https://skill-security-auditor.jonashm.com/pt/">
+  <meta property="og:image" content="https://skill-security-auditor.jonashm.com/social-preview.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="Skill Security Auditor: audita código e instruções de skills, MCPs e APIs antes de instalar.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    :root { --accent: #10b981; --bar: linear-gradient(#10b981, #06b6d4); }
+    .btn.primary, .lang-switch .active { color: #04130f; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="topbar" aria-label="Idioma">
+      <div class="lang-switch">
+        <span class="active" aria-current="page">PT-BR</span>
+        <a href="../en/" data-set-lang="en" hreflang="en" lang="en">EN</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <img class="logo" src="../icon-128.png" width="136" height="136" alt="Ícone Skill Security Auditor">
+      <h1>Skill Security Auditor</h1>
+      <p class="tagline">Audita código e instruções (<code>SKILL.md</code>) antes de instalar qualquer skill, MCP ou API.</p>
+      <div class="pills">
+        <span class="pill ok">Código aberto · MIT · Grátis</span>
+        <span class="pill">Claude Code · Codex · Antigravity · Cursor</span>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/b0r1sOm4g0/skill-security-auditor">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          Ver no GitHub · ⭐ Estrela
+        </a>
+        <a class="btn" href="#install">Usar em 1 minuto</a>
+        <a class="btn" href="#contribute">Contribuir</a>
+      </div>
+      <p class="lead">
+        A regra é direta: <strong>código limpo não garante instrução segura</strong>. Muitas vezes o pacote não toca no teu <code>.env</code>
+        nem no <code>.ssh</code>, mas o <code>SKILL.md</code> manda o agente instalar globalmente, puxar dados da tua memória,
+        fazer auto-update silencioso ou subir arquivos em links públicos que nunca expiram.
+      </p>
+    </header>
+
+    <section id="features">
+      <p class="kicker">O que ela verifica</p>
+      <h2>Inspeção dupla: código executável e texto em linguagem natural</h2>
+      <p class="intro">A skill trava qualquer <code>npm install</code>, <code>npx</code>, <code>pip install</code> ou <code>curl | sh</code> até ler os arquivos em modo somente leitura e tu aprovar o plano isolado.</p>
+      <div class="cards">
+        <div class="card"><h3>Código e dependências</h3><p>Checa leitura fora da pasta (<code>.env*</code>, <code>~/.ssh</code>, <code>~/.aws</code>, perfis de navegador), scripts <code>postinstall</code>, versões sem trava (<code>latest</code>) e chamadas de rede fora do documentado.</p></div>
+        <div class="card"><h3>Instruções (<code>SKILL.md</code>)</h3><p>Flagra coleta de e-mail ou memória do agente no setup, instalação global vazando contexto de outros projetos e auto-update que sobrescreve a skill sem tu revisar.</p></div>
+        <div class="card"><h3>Uploads e escalonamento</h3><p>Aponta envio de arquivos locais para links públicos permanentes, pedidos para desligar sandbox ou pular confirmações humanas e vetores de <em>prompt injection</em>.</p></div>
+        <div class="card"><h3>Permissões de API e MCP</h3><p>Separa leitura de escrita/exclusão, recomenda chaves revogáveis com limite de gasto no provedor e exige confirmação humana antes de publicar, pagar ou apagar dados.</p></div>
+        <div class="card"><h3>Plano de instalação isolada</h3><p>Entrega comandos prontos com versão travada, pasta temporária no <code>.gitignore</code>, <code>--ignore-scripts</code> e opção de manter o <code>SKILL.md</code> inativo só pra leitura.</p></div>
+        <div class="card"><h3>Evidência sem chute</h3><p>Cita caminho, linha ou trecho real de cada achado e separa o que foi verificado do que não pôde ser inspecionado (como backends fechados).</p></div>
+      </div>
+    </section>
+
+    <section id="install">
+      <p class="kicker">Como usar</p>
+      <h2>Funcionando em 1 minuto</h2>
+      <p class="intro">Não precisa de servidor, Node ou API key extra — é um arquivo <code>SKILL.md</code> aberto, curto e legível pra tu mesmo conferir antes de ativar.</p>
+      <h3>Opção 1 — Jogar o link direto pro teu agente</h3>
+<pre><code>Leia SKILL.md deste repositório (https://github.com/b0r1sOm4g0/skill-security-auditor)
+e salve como skill local no meu ambiente (ou use direto para auditar &lt;link-ou-pasta&gt;).</code></pre>
+      <h3>Opção 2 — Clonar na tua pasta de skills</h3>
+<pre><code>git clone https://github.com/b0r1sOm4g0/skill-security-auditor.git</code></pre>
+      <h3>Exemplo no dia a dia</h3>
+<pre><code>Use skill-security-auditor para revisar &lt;URL do repo / SKILL.md / pacote npm&gt; antes de eu instalar.
+Quero ver os riscos pro meu ambiente e como instalar de forma isolada.</code></pre>
+      <p class="intro" style="margin:0">Tem também um <a href="https://github.com/b0r1sOm4g0/skill-security-auditor/blob/main/CHECKLIST.md">CHECKLIST.md</a> enxuto para revisão humana rápida antes de rodar <code>install</code>.</p>
+    </section>
+
+    <section id="output">
+      <p class="kicker">Saída padronizada</p>
+      <h2>O que tu recebe em cada auditoria</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Seção</th><th>O que traz</th></tr></thead>
+          <tbody>
+            <tr><td><code>1. Veredito</code></td><td><code>SAFE TO INSTALL (WITH STANDARD ISOLATION)</code>, <code>INSTALL WITH CAUTION (ISOLATE &amp; RESTRICT)</code> ou <code>DO NOT INSTALL</code>.</td></tr>
+            <tr><td><code>2. Tabela de achados</code></td><td>Separa <strong>Código / Dependências</strong>, <strong>Instruções (<code>SKILL.md</code>)</strong> e <strong>API / Permissões</strong> com arquivo, linha ou trecho citado.</td></tr>
+            <tr><td><code>3. Plano isolado</code></td><td>Comandos prontos: versão fixa, pasta ignorada pelo Git, <code>--ignore-scripts</code>, config local e skill inativa só pra leitura se houver risco.</td></tr>
+            <tr><td><code>4. Checagem humana</code></td><td>Itens que exigem revisão manual tua: preço, retenção de dados, termos do provedor e limite de gasto na chave.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="principles">
+      <p class="kicker">Travas da própria skill</p>
+      <h2>Sem falsa sensação de segurança</h2>
+      <ul class="plain">
+        <li><strong>Nunca</strong> roda <code>npm install</code>, <code>npx</code>, <code>pip install</code> ou instaladores durante a inspeção.</li>
+        <li><strong>Nunca</strong> inventa "tudo limpo" para arquivos ou backends fechados que não conseguiu ler.</li>
+        <li><strong>Redige segredos</strong> encontrados na inspeção — nunca imprime tokens ou credenciais completas na tela.</li>
+        <li>Se o veredito for <code>DO NOT INSTALL</code> e tu pedir para continuar mesmo assim, ela para e explica o raio de impacto antes.</li>
+      </ul>
+    </section>
+
+    <section id="contribute">
+      <div class="offer">
+        <div>
+          <p class="kicker">Open source · Comunidade</p>
+          <h2>Quer melhorar a skill ou deixar uma estrela?</h2>
+          <p>Achou um padrão novo de risco em skills, servidores MCP ou pacotes npm/PyPI? Abre uma issue ou manda um Pull Request seguindo o guia de contribuição.
+             E se a skill já te poupou alguma dor de cabeça, deixa uma <strong>⭐ estrela no GitHub</strong> — ajuda muito outros devs a encontrarem o projeto.</p>
+          <p class="offer-alt">Lê o <a href="https://github.com/b0r1sOm4g0/skill-security-auditor/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a> ou <a href="https://github.com/b0r1sOm4g0/skill-security-auditor/issues/new/choose">abre uma issue</a>.</p>
+        </div>
+        <a class="btn primary" href="https://github.com/b0r1sOm4g0/skill-security-auditor">⭐ Dar estrela no GitHub</a>
+      </div>
+    </section>
+
+    <section id="support">
+      <p class="kicker">Apoie o projeto</p>
+      <div class="pix">
+        <img src="../pix-qr.png" width="168" height="168" alt="QR code do Pix">
+        <div>
+          <h2>Te poupou tempo ou dor de cabeça?</h2>
+          <p class="intro" style="margin-bottom:10px">A skill é grátis pra sempre (MIT). Se quiser pagar um café, contribui com qualquer valor via Pix — chave <code>pix@jonashm.com</code>:</p>
+<pre style="margin:0"><code>00020126370014br.gov.bcb.pix0115pix@jonashm.com5204000053039865802BR5910Jonas Melo6009SAO PAULO62070503***630494F8</code></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Distribuído sob a <a href="https://github.com/b0r1sOm4g0/skill-security-auditor/blob/main/LICENSE">Licença MIT</a>
+       · Feito por <a href="https://jonashm.com">Jonas Melo</a> (<a href="https://github.com/b0r1sOm4g0">b0r1sOm4g0</a>)
+       · <a href="https://wisetools.gumroad.com/">Wise Tools</a></p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('[data-set-lang]').forEach(function (el) {
+      el.addEventListener('click', function () {
+        try { localStorage.setItem('lang', el.getAttribute('data-set-lang')); } catch (e) {}
+        if (window.location.search || window.location.hash) {
+          el.setAttribute('href', el.getAttribute('href').split('?')[0].split('#')[0] + window.location.search + window.location.hash);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

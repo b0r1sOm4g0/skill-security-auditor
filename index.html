@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skill Security Auditor: audita skills, MCPs e APIs antes de instalar</title>
+  <meta name="description" content="Skill open-source (MIT) para agentes de IA auditarem código e instruções (SKILL.md) de skills, MCPs, CLIs e APIs antes da instalação.">
+  <link rel="alternate" hreflang="pt-BR" href="https://skill-security-auditor.jonashm.com/pt/">
+  <link rel="alternate" hreflang="en" href="https://skill-security-auditor.jonashm.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://skill-security-auditor.jonashm.com/">
+  <link rel="icon" type="image/png" sizes="128x128" href="icon-128.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#0d1117">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Skill Security Auditor">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Skill Security Auditor: audita skills, MCPs e APIs antes de instalar">
+  <meta property="og:description" content="Skill open-source (MIT) para agentes de IA auditarem código e instruções (SKILL.md) de skills, MCPs, CLIs e APIs antes da instalação.">
+  <meta property="og:url" content="https://skill-security-auditor.jonashm.com/">
+  <meta property="og:image" content="https://skill-security-auditor.jonashm.com/social-preview.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="Skill Security Auditor: audit skills, MCPs and APIs before installing. Code and instructions.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="style.css">
+  <style>
+    :root { --accent: #10b981; --bar: linear-gradient(#10b981, #06b6d4); }
+    .btn.primary, .lang-switch .active { color: #04130f; }
+  </style>
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('lang'); } catch (e) {}
+      var target = null;
+      if (saved === 'pt' || saved === 'en') {
+        target = saved;
+      } else {
+        var langs = (navigator.languages && navigator.languages.length)
+          ? navigator.languages
+          : (navigator.language ? [navigator.language] : []);
+        for (var i = 0; i < langs.length; i++) {
+          var l = String(langs[i] || '').toLowerCase();
+          if (l === 'pt' || l.indexOf('pt-') === 0 || l.indexOf('pt_') === 0) {
+            target = 'pt';
+            break;
+          }
+        }
+        if (!target) target = 'en';
+      }
+      document.documentElement.classList.add('redirecting');
+      try {
+        window.location.replace(target + '/' + window.location.search + window.location.hash);
+      } catch (e) {
+        document.documentElement.classList.remove('redirecting');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <main class="chooser">
+    <img class="logo" src="icon-128.png" width="136" height="136" alt="Ícone Skill Security Auditor">
+    <h1>Skill Security Auditor</h1>
+    <p class="tagline">Escolhe o teu idioma · Choose your language</p>
+    <div class="actions">
+      <a class="btn primary" href="pt/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+      <a class="btn" href="en/" hreflang="en" lang="en">English</a>
+    </div>
+    <noscript>
+      <p class="intro">JavaScript tá desativado. Escolhe um dos links acima pra continuar.<br>JavaScript is disabled. Pick one of the links above to continue.</p>
+    </noscript>
+  </main>
+</body>
+</html>
