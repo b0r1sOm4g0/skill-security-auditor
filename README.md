@@ -20,6 +20,7 @@
 
 <p align="center">
   ⭐ <strong>Curtiu a skill?</strong> <a href="https://github.com/b0r1sOm4g0/skill-security-auditor">Deixa uma estrela aqui no repositório</a> — ajuda muito o projeto a chegar em mais devs!<br>
+  🏆 <strong>Curtiu? <a href="https://mamaevireidev.com.br/?p=skill-security-auditor">Vota no ranking do mamãe virei dev</a></strong> — é só abrir a ficha e curtir, sem cadastro.<br>
   🌐 <a href="https://skill-security-auditor.jonashm.com/">Página do projeto</a> · 🤝 <a href="#-como-contribuir">Contribuir</a> · ☕ <a href="#-apoie-o-projeto">Apoiar no Pix</a> · 🇺🇸 <a href="#-english-summary">English</a>
 </p>
 
